@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Haider-Ali127/leetcode-dailytasks/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Haider-Ali127/leetcode-dailytasks/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Haider-Ali127/leetcode-dailytasks/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0168-excel-sheet-column-title](https://github.com/Haider-Ali127/leetcode-dailytasks/tree/master/0168-excel-sheet-column-title) |
 ## String
 |  |
 | ------- |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Haider-Ali127/leetcode-dailytasks/tree/master/0058-length-of-last-word) |
 | [0076-minimum-window-substring](https://github.com/Haider-Ali127/leetcode-dailytasks/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/Haider-Ali127/leetcode-dailytasks/tree/master/0125-valid-palindrome) |
+| [0168-excel-sheet-column-title](https://github.com/Haider-Ali127/leetcode-dailytasks/tree/master/0168-excel-sheet-column-title) |
 | [0242-valid-anagram](https://github.com/Haider-Ali127/leetcode-dailytasks/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/Haider-Ali127/leetcode-dailytasks/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Haider-Ali127/leetcode-dailytasks/tree/master/0438-find-all-anagrams-in-a-string) |
